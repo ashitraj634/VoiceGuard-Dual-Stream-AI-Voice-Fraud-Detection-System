@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+torch
+torchaudio
+transformers
+librosa
+soundfile
+pandas
+numpy
+scipy
+xgboost
+joblib
+google-genai
+requests
+pydantic
+python-multipart
